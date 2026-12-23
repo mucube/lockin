@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Lock In</title>
+<link rel="stylesheet" href="ui.css">
+<body class="popup">
+  <section id="setup" hidden>
+    <div class="row duration">
+      <input id="hours" type="number" min="0" max="12" value="1" aria-label="Hours"> h
+      <input id="minutes" type="number" min="0" max="59" value="0" aria-label="Minutes"> min
+    </div>
+    <div class="row" id="presets">
+      <button data-minutes="25">25m</button>
+      <button data-minutes="50">50m</button>
+      <button data-minutes="90">1h 30m</button>
+      <button data-minutes="180">3h</button>
+    </div>
+    <button id="start" class="primary">Lock in</button>
+  </section>
+
+  <section id="locked" hidden>
+    <div id="remaining" class="time" role="timer"></div>
+    <p class="muted">left. No stopping early.</p>
+    <div class="row">
+      <button data-extend="15">+15 min</button>
+      <button data-extend="30">+30 min</button>
+      <button data-extend="60">+1 hour</button>
+    </div>
+  </section>
+
+  <h2>Blocked during a session</h2>
+  <div id="categories"></div>
+  <form id="addForm" class="row">
+    <input id="site" placeholder="example.com" aria-label="Site to block" autocomplete="off">
+    <button>Block site</button>
+  </form>
+  <p id="error" role="alert" hidden></p>
+  <ul id="custom"></ul>
+  <p id="warning" hidden></p>
+
+  <script src="sites.js"></script>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

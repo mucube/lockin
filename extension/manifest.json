@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Lock In",
+  "version": "1.1.0",
+  "description": "Blocks distracting sites for a set time. Once a session starts, it can't be stopped early.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "lock-in-7f3c9e21@study.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "webNavigation",
+    "webRequest",
+    "webRequestBlocking",
+    "notifications",
+    "nativeMessaging",
+    "<all_urls>"
+  ],
+  "background": { "scripts": ["sites.js", "background.js"] },
+  "browser_action": {
+    "default_title": "Lock In",
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg"
+  },
+  "icons": { "48": "icon.svg", "96": "icon.svg" }
+}

@@ -1,0 +1,12 @@
+# Build output
+/LockIn.exe
+/lockin.zip
+/testbuild/
+bin/
+obj/
+
+# Signed extension from Mozilla
+*.xpi
+web-ext-artifacts/
+
+node_modules/
